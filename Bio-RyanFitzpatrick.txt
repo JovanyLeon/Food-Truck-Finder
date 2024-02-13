@@ -1,0 +1,3 @@
+Ryan Fitzpatrick is a first year student at Drexel University studying Computer Science in the College of Computing and Informatics. He
+has beginner-level knowledge of HTML, Python, and Java. Ryan graduated from Washington Township High School as part of the top 1% from his
+class.
