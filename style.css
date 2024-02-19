@@ -10,6 +10,7 @@ h1 {
 
 .logo {
     margin-right: 10px; /* Adjust the margin as needed */
+    width: 80px;
 }
 
 /* Beginning of Search Bar */
@@ -50,3 +51,15 @@ input {
 }
 
 /* End of search bar */
+.slogan {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.dropdown {
+    float: right;
+}
+
+.map {
+    text-align: center;
+}
