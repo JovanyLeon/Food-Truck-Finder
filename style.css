@@ -1,5 +1,6 @@
 body {
 background-color: #D2B48C;
+overflow: hidden;
 }
 .Top {
     align-items: center; /* Align items vertically */
@@ -64,5 +65,5 @@ input {
 
 .map {
     text-align: center; /* this literally does nothing why is it here */
-    float: center;
+    float: center   ;
 }

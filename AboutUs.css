@@ -1,5 +1,6 @@
 body {
 background-color: #D2B48C;
+overflow: hidden;
 }
 .Top {
     align-items: center; /* Align items vertically */
