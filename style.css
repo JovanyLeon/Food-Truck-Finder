@@ -53,7 +53,9 @@ input {
 /* End of search bar */
 .slogan {
     text-align: center;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: "Allura", cursive;
+    font-weight: 400;
+    font-style: normal;
 }
 
 .link {
@@ -65,7 +67,5 @@ input {
 }
 
 h3 {
-    font-family: "Allura", cursive;
-    font-weight: 400;
-    font-style: normal;
+
 }
