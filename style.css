@@ -63,3 +63,9 @@ input {
 .map {
     text-align: center;
 }
+
+h3 {
+    font-family: "Allura", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
