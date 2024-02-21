@@ -2,22 +2,56 @@
 <html>
 <head>
     <link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/x-icon" href="./images/favicon.png">
     <title>Food Truck Finder</title>
 </head>
 
 <body>
+
+    <div class="dropdown">
+        <div class="dropdown-content">
+        <a href="AboutUs.html">About Us</a>
+        </div>
+    </div>
+
     <div class="Top">
-        <img src="Logo.png" class="logo">
+        <img src="images/favicon.png" class="logo">
         <h1>
             Food Truck Finder
         </h1>
     </div>
-    
+
     <hr>
     <div class="dropdown">
     <a href="#">About Us</a>
-        <a href="#">Help</a>
     <p><iframe src="https://www.google.com/maps/d/u/1/embed?mid=14wIx7BJldSCM3JBKHtCVKaXabf6Kpxk&ehbc=2E312F&noprof=1" width="800" height="700"></iframe></p>
     </div>
+
+<!--This is the beginning of the search bar code-->
+    <div class="search-wrapper">
+        <label for="search">Search for a Food Truck</label>
+        <input type="search" id="search">
+    </div>
+    <div class="truck-cards">
+        <div class="card">
+            <div class="header">Truck Name</div>
+            <div class="body">Truck Website</div>
+        </div>
+    </div>
+<!--This is the end of the search bar code-->
+
+<div class="slogan">
+    <h2>Fuel your campus cravings!!!</h2>
+</div>
+
+<!--This is the beginning of the map code-->
+<div class="map">
+    <p>
+        <iframe src="https://www.google.com/maps/d/u/1/embed?mid=14wIx7BJldSCM3JBKHtCVKaXabf6Kpxk&ehbc=2E312F&noprof=1" width="800" height="700">
+        </iframe>
+    </p>
+</div>
+<!--This is the end of the map code-->    
+
 </body>
 </html>
