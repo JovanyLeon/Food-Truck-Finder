@@ -1,7 +1,21 @@
+
 body {
-background-color: #D2B48C;
-overflow: hidden;
+    background: linear-gradient(45deg, #333333, #07294D, #006699,#E1E1E0,#FFC600, #FFC600,#FFC600);
+    background-size: 300% 300%;
+    animation: color 26s ease-in-out infinite; /* Added 's' for seconds */
 }
+@keyframes color {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
 .Top {
     align-items: center; /* Align items vertically */
 }
