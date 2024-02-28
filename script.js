@@ -1,30 +1,29 @@
-const truckCardTemplate = document.querySelector("[data-truck-template]")
-const truckCardContainer = document.querySelector("[data-truck-cards-container]")
+const userCardTemplate = document.querySelector("[data-user-template]")
+const userCardContainer = document.querySelector("[data-user-cards-container]")
 const searchInput = document.querySelector("[data-search]")
 
-let trucks = []
+let users = []
 
 searchInput.addEventListener("input", e => {
-    const value = e.target.value.toLowerCase()
-    trucks.forEach(truck => {
-        const isVisible = 
-            truck.name.toLowerCase().includes(value) || 
-            truck.website.toLowerCase().includes(value)
-        truck.element.classList.toggle("hide", !isVisible)
-    })
+  const value = e.target.value.toLowerCase()
+  users.forEach(user => {
+    const isVisible =
+      user.name.toLowerCase().includes(value) ||
+      user.email.toLowerCase().includes(value)
+    user.element.classList.toggle("hide", !isVisible)
+  })
 })
 
-fetch('trucks.json')
-    console.log(data)
-    .then(res => res.json())
-    .then(data => {
-        trucks = data.map(truck => {
-            const card = truckCardTemplate.content.cloneNode(true).children[0]
-            const header = card.querySelector("[data-header]")
-            const body = card.querySelector("[data-body]")
-            header.textContent = truck.name
-            body.textContent = truck.website
-            truckCardContainer.append(card)
-            return { name: truck.name, email: truck.email, element: card}
-        })
+fetch("https://jsonplaceholder.typicode.com/users")
+  .then(res => res.json())
+  .then(data => {
+    users = data.map(user => {
+      const card = userCardTemplate.content.cloneNode(true).children[0]
+      const header = card.querySelector("[data-header]")
+      const body = card.querySelector("[data-body]")
+      header.textContent = user.name
+      body.textContent = user.email
+      userCardContainer.append(card)
+      return { name: user.name, email: user.email, element: card }
     })
+  })
