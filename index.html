@@ -31,17 +31,17 @@
 
     <hr>
 <!--This is the beginning of the search bar code-->
-    <div class="search-wrapper">
-        <label for="search">Search for a Food Truck</label>
-        <input type="search" id="search" data-search>
+<div class="search-wrapper">
+    <label for="search">Search Users</label>
+    <input type="search" id="search" data-search>
+  </div>
+  <div class="user-cards" data-user-cards-container></div>
+  <template data-user-template>
+    <div class="card">
+      <div class="header" data-header></div>
+      <div class="body" data-body></div>
     </div>
-    <div class="truck-cards" data-truck-cards-container></div>
-    <template data-truck-template>
-        <div class="card">
-            <div class="header" data-header></div>
-            <div class="body" data-body></div>
-        </div>
-    </template>
+  </template>
 <!--This is the end of the search bar code-->
 
 <!--This is the beginning of the map code-->

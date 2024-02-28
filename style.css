@@ -33,37 +33,37 @@ h1 {
     display: flex;
     flex-direction: column;
     gap: .25rem;
-}
-
-input {
+  }
+  
+  input {
     font-size: 1rem;
-}
-
-.user-cards {
+  }
+  
+  .user-cards {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
     gap: .25rem;
     margin-top: 1rem;
-}
-
-.card {
-    border: solid black;
+  }
+  
+  .card {
+    border: 1px solid black;
     background-color: white;
     padding: .5rem;
-}
-
-.card > .header {
+  }
+  
+  .card > .header {
     margin-bottom: .25rem;
-}
-
-.card > .body {
+  }
+  
+  .card > .body {
     font-size: .8rem;
     color: #777;
-}
-
-.hide {
+  }
+  
+  .hide {
     display: none;
-}
+  }
 
 /* End of search bar */
 .slogan {
@@ -81,3 +81,34 @@ input {
     text-align: center; /* this literally does nothing why is it here */
     float: center;
 }
+
+/* Start of custom sidebar*/
+*::-webkit-scrollbar {
+    height: 10px;
+    width: 10px;
+  }
+  *::-webkit-scrollbar-track {
+    border-radius: 5px;
+    background-color: #DFE9EB;
+  }
+  
+  *::-webkit-scrollbar-track:hover {
+    background-color: #B8C0C2;
+  }
+  
+  *::-webkit-scrollbar-track:active {
+    background-color: #B8C0C2;
+  }
+  
+  *::-webkit-scrollbar-thumb {
+    border-radius: 5px;
+    background-color: #686868;
+  }
+  
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: #686868;
+  }
+  
+  *::-webkit-scrollbar-thumb:active {
+    background-color: #686868;
+  }
