@@ -23,6 +23,15 @@ h1 {
     text-align: center;
 }
 
+.colors {
+  position: absolute;
+  right: 0px;
+  width: 300px;
+  padding: 10px;
+  
+}
+
+
 .logo {
     margin-right: 10px; /* Adjust the margin as needed */
     width: 80px;
