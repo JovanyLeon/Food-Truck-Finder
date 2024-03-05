@@ -26,8 +26,10 @@ h3 {
     text-align: center;
 }
 .logo {
-    margin-right: 10px; /* Adjust the margin as needed */
+  margin-right: 10px; /* Adjust the margin as needed */
+  width: 180px;
 }
+
 .link {
 	float: right;
 }
@@ -77,4 +79,10 @@ h3 {
 .link:hover {
   background-color: #3e8e41;
   color: white;
+}
+
+.Dragon {
+  width: 150px;
+  height: 100px;
+
 }
