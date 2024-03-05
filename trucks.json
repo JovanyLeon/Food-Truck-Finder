@@ -1,13 +1,14 @@
 [
-    {
-      "id": 0,
-      "name": "Test Truck",
-      "website": "drexel.edu"
-    },
-    {
-        "id": 1,
-        "name": "Test Truck 2",
-        "website": "website 2"
-       
-      }
-  ]
+  {
+    "name": "Friendly Tasty Dishes",
+    "website": "example.com"
+  },
+  {
+    "name": "Philly Halal Food",
+    "website": "example2.com"
+  },
+  {
+    "name": "Food Truck #3",
+    "website": "example3.com"
+  }
+] 
