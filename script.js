@@ -12,7 +12,7 @@ searchInput.addEventListener("input", e => {
   users.forEach(user => {
     const isVisible =
       user.name.toLowerCase().includes(value) ||
-      user.website.toLowerCase().includes(value)
+      user.website.toLowerCase().includes(value) || user.foodType.toLowerCase().includes(value)
     user.element.classList.toggle("hide", !isVisible)
   })
 })
@@ -28,6 +28,17 @@ fetch("trucks.json")
       header.textContent = user.name
       body.textContent = user.website
       underBody.textContent = user.foodType
+
+      // link code start
+      const link = document.createElement('a');
+      link.href = user.website;
+      link.textContent = user.website;
+      link.target = "_blank";
+      // Append the link to the body element
+      body.innerHTML = '';  // Clear existing content if any
+      body.appendChild(link);
+      // link code end
+
       userCardContainer.append(card)
       return { name: user.name, website: user.website, foodType: user.foodType, element: card }
     })
