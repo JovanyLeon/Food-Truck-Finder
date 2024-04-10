@@ -1,8 +1,13 @@
+html{
+  height: -webkit-fill-available;
+  width: -webkit-fill-available;
+}
 
 body {
     background: linear-gradient(45deg, #333333, #07294D, #006699,#E1E1E0,#FFC600, #FFC600,#FFC600);
     background-size: 300% 300%;
     animation: color 26s ease-in-out infinite; /* Added 's' for seconds */
+
 }
 @keyframes color {
     0% {
@@ -30,7 +35,6 @@ h1 {
   padding: 10px;
   
 }
-
 
 .logo {
   margin-right: 10px; /* Adjust the margin as needed */
@@ -87,7 +91,6 @@ h1 {
 }
 
 .map {
-    text-align: center; /* this literally does nothing why is it here */
     float: center;
 }
 
