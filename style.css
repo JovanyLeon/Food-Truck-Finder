@@ -91,7 +91,7 @@ h1 {
 }
 
 .map {
-    float: center;
+  text-align: center; 
 }
 
 /* Start of custom sidebar*/
