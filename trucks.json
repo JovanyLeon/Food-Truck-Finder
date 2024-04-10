@@ -1,18 +1,22 @@
 [
   {
     "name": "Friendly Tasty Dishes",
-    "website": "example.com"
+    "website": "example.com",
+    "foodType": "Halal"
   },
   {
     "name": "Philly Halal Food",
-    "website": "example2.com"
+    "website": "example2.com",
+    "foodType": "Halal"
   },
   {
     "name": "Food Truck #3",
-    "website": "example3.com"
+    "website": "example3.com",
+    "foodType": "example"
   },
   {
     "name": "Food Truck #4",
-    "website": "example4.com"
+    "website": "example4.com",
+    "foodType": "example"
   }
 ] 
