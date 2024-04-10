@@ -24,9 +24,11 @@ fetch("trucks.json")
       const card = userCardTemplate.content.cloneNode(true).children[0]
       const header = card.querySelector("[data-header]")
       const body = card.querySelector("[data-body]")
+      const underBody = card.querySelector("[data-underBody]")
       header.textContent = user.name
       body.textContent = user.website
+      underBody.textContent = user.foodType
       userCardContainer.append(card)
-      return { name: user.name, website: user.website, element: card }
+      return { name: user.name, website: user.website, foodType: user.foodType, element: card }
     })
   })
