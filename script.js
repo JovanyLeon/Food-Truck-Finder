@@ -7,6 +7,8 @@ const searchInput = document.querySelector("[data-search]")
 
 let users = []
 
+userCardContainer.style.display = "none";
+
 searchInput.addEventListener("input", e => {
   const value = e.target.value.toLowerCase()
   users.forEach(user => {
@@ -15,6 +17,10 @@ searchInput.addEventListener("input", e => {
       user.website.toLowerCase().includes(value) || user.foodType.toLowerCase().includes(value)
     user.element.classList.toggle("hide", !isVisible)
   })
+
+  // Toggle user cards display based on search input
+  const hasValue = value.trim() !== ""
+  userCardContainer.style.display = hasValue ? "grid" : "none";
 })
 
 fetch("trucks.json")
