@@ -10,13 +10,53 @@
     "foodType": "Halal"
   },
   {
-    "name": "Food Truck #3",
+    "name": "Nanu's Nashville Hot Chicken",
     "website": "example3.com",
-    "foodType": "example"
+    "foodType": "Hot Chicken"
   },
   {
-    "name": "Food Truck #4",
+    "name": "Cucina Zapata",
     "website": "example4.com",
-    "foodType": "example"
+    "foodType": "Asian, Mexican"
+  },
+  {
+    "name": "Schmear It",
+    "website": "example4.com",
+    "foodType": "Bagel"
+  },
+  {
+    "name": "Pete's Little Lunch Box",
+    "website": "example4.com",
+    "foodType": "Multi"
+  },
+  {
+    "name": "Dos Hermanos Tacos",
+    "website": "example4.com",
+    "foodType": "Mexican"
+  },
+  {
+    "name": "Pyramid Pizza",
+    "website": "example4.com",
+    "foodType": "Pizza"
+  },
+  {
+    "name": "Le Dominique Creperie",
+    "website": "example4.com",
+    "foodType": "Dessert"
+  },
+  {
+    "name": "NY's Famous Gyro",
+    "website": "example4.com",
+    "foodType": "Halal"
+  },
+  {
+    "name": "Happy Sunshine",
+    "website": "example4.com",
+    "foodType": "American"
+  },
+  {
+    "name": "Ricky Cafe",
+    "website": "example4.com",
+    "foodType": "American, Chinese"
   }
 ] 
