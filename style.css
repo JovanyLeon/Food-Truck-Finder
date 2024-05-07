@@ -142,3 +142,19 @@ h1 {
     background-color: #3e8e41;
     color: white;
   }
+
+.colorcode {
+    float: right;
+    text-align: center;
+    margin-right: 180px; /* Adjust as needed */
+}
+
+.colorcode table {
+    margin: 0 auto; /* This centers the table */
+}
+
+.colorcode th, .colorcode td {
+    padding: 5px;
+    border: 1px solid #000; /* Adding borders for better visualization */
+}
+
