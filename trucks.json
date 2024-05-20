@@ -1,62 +1,62 @@
 [
   {
     "name": "Friendly Tasty Dishes",
-    "website": "example.com",
+    "website": "FriendlyTastyDishes.html",
     "foodType": "Halal"
   },
   {
     "name": "Philly Halal Food",
-    "website": "template.html",
+    "website": "PhillyHalalFood.html",
     "foodType": "Halal"
   },
   {
     "name": "Nanu's Nashville Hot Chicken",
-    "website": "example3.com",
+    "website": "NanusHotChicken.html",
     "foodType": "Hot Chicken"
   },
   {
     "name": "Cucina Zapata",
-    "website": "example4.com",
+    "website": "CucinaZapata.html",
     "foodType": "Asian, Mexican"
   },
   {
     "name": "Schmear It",
-    "website": "example4.com",
+    "website": "SchmearIt.html",
     "foodType": "Bagel"
   },
   {
     "name": "Pete's Little Lunch Box",
-    "website": "example4.com",
+    "website": "PetesLunchBox.html",
     "foodType": "Multi"
   },
   {
     "name": "Dos Hermanos Tacos",
-    "website": "example4.com",
+    "website": "DosHermanos.html",
     "foodType": "Mexican"
   },
   {
-    "name": "Pyramid Pizza",
-    "website": "example4.com",
+    "name": "Jimmy's Truck",
+    "website": "JimmysTruck.html",
     "foodType": "Pizza"
   },
   {
     "name": "Le Dominique Creperie",
-    "website": "example4.com",
+    "website": "LeDominique.html",
     "foodType": "Dessert"
   },
   {
     "name": "NY's Famous Gyro",
-    "website": "example4.com",
+    "website": "NYFamousGyro.html",
     "foodType": "Halal"
   },
   {
     "name": "Happy Sunshine",
-    "website": "example4.com",
+    "website": "HappySunshine.html",
     "foodType": "American"
   },
   {
     "name": "Ricky Cafe",
-    "website": "example4.com",
+    "website": "RickysCafe.html",
     "foodType": "American, Chinese"
   }
 ] 
