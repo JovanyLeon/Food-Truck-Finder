@@ -1,7 +1,7 @@
 body {
-    background: linear-gradient(45deg, #333333, #07294D, #006699,#E1E1E0,#FFC600, #FFC600,#FFC600);
-    background-size: 300% 300%;
-    animation: color 26s ease-in-out infinite; /* Added 's' for seconds */
+  background: linear-gradient(45deg, #333333, #07294D, #006699,#E1E1E0,#FFC600, #FFC600,#FFC600);
+  background-size: 300% 300%;
+  animation: color 26s ease-in-out infinite; /* Added 's' for seconds */
 }
 @keyframes color {
     0% {
@@ -17,14 +17,14 @@ body {
 }
 
 .Top {
-    align-items: center; /* Align items vertically */
+  align-items: center; /* Align items vertically */
 }
 h1 {
-    text-align: center;
+  text-align: center;
 }
 h3 {
-    text-align: center;
-    font-weight: normal;
+  text-align: center;
+  font-weight: normal;
 }
 .logo {
   margin-right: 10px; /* Adjust the margin as needed */
@@ -83,8 +83,9 @@ h3 {
   color: white;
 }
 
-.truckPhoto {
-  float: center;
-  width: 100px;
-  height: 100px;
+.truckPhoto img{
+  float: right   ;
+  width: 30%;
+  height: 30%;
 }
+
