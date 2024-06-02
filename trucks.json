@@ -58,5 +58,45 @@
     "name": "Ricky Cafe",
     "website": "RickysCafe.html",
     "foodType": "American, Chinese"
+  },
+  {
+    "name": "Phillly Halal Gyro",
+    "website": "PhillyHalalGyro.html",
+    "foodType": "Halal"
+  },
+  {
+    "name": "Fresh Smoothies",
+    "website": "FreshSmoothies.html",
+    "foodType": "Dessert"
+  },
+  {
+    "name": "Dasu Kitchen",
+    "website": "DasuKitchen.html",
+    "foodType": "Halal"
+  },
+  {
+    "name": "Kami Korean",
+    "website": "KamiKorean.html",
+    "foodType": "Korean"
+  },
+  {
+    "name": "MEGA Food Truck",
+    "website": "Halal",
+    "foodType": "Halal"
+  },
+  {
+    "name": "Halal Taste",
+    "website": "HalalTaste.html",
+    "foodType": "Halal"
+  },
+  {
+    "name": "Ali Halal Gyro",
+    "website": "AliHalalGyro.html",
+    "foodType": "Halal"
+  },
+  {
+    "name": "NY Halal Gyro",
+    "website": "NYHalalGyro.html",
+    "foodType": "Halal"
   }
 ] 
